@@ -1,122 +1,197 @@
-<!DOCTYPE html>
-<!-- saved from url=(0022)http://127.0.0.1:5500/ -->
-<html lang="it"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--icone boostrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- CSS personalizzati -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- Navbar Bootstrap -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Blog Cinema</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Chi Siamo</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">Contatti</a>
+            </li> 
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+
+    <!--header-->
+   <header class="container-fluid">
+   <div class="row vh-100 justify-content-center align-items-center">
+   <div class="col-12">
+   <h1 class="text-white text-center">Blog Cinema</h1>
+        </div>
+    </div>
+   </header>
+
+
+   <!-- section card -->
+   <section class="container">
+   <div class="row justify-content-center">
+   <div class="text-white text-center my-5">
+    <h2>tutti gli articoli</h2>
+    </div>
+   <div class= "col-12 col-md-3 d-flex justify-content-center">
+<div class="card bg-dark text-white" style="width: 18rem;">
+  <img src="./med/imm2.jpg" class="card-img-top" alt="immagine cinema">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+    </div>
+  </div>
+
+</div>
+ <div class= "col-12 col-md-3 bg-info d-flex justify-content-center">
+<div class="card bg-dark text-white" style="width: 18rem;">
+  <img src="./med/immcinema.jpg" class="card-img-top" alt="immagine film">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+     </div>
+  </div>
+
+</div>
+<div class= "col-12 col-md-3 d-flex justify-content-center">
+<div class="card bg-dark text-white" style="width: 18rem;">
+  <img src="./med/imm23.jpg" class="card-img-top" alt="prenota qui">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-outline-light">Go somewhere</a>
+     </div>
+  </div>
+</div>
+   
+   </div>
+   </section>
+
+   <!--section form-->
+   <section class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 text-white text-center my-5">
+        <h2>lavora con noi</h2>
+        <div class="col-12 col-md-4">
+     </div>
+<form class="bg-secondari rounded-4 p-5">
+  <div class="mb-3 text white">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3 text white">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="button" class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  invia
+</button>
+</form>
+        </div>
+      </div>
+    </div>
+ </section>
+
+
+ <!--footer-->
+
+<footer class="container-fluid"> 
+<div class="row text-white justify-content-around footer-custom bg-secondary mt-5 align-items-center">
+  <div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+<p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem maiores in nam qui animi et pariatur suscipit molestias vitae ut veniam voluptatem blanditiis corrupti fuga corporis adipisci aut, vero magni.</p>
+  </div>
+<div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+  <ul>
+    <li>link uno</li>
+    <li>link due</li>
+    <li>link tre</li>
+  </ul>
+  </div>
+  <div class="col-12 col-md-3 d-flex justify-content-center list-footer">
+  <ul>
+    <li>link facebook <i class="bi bi-facebook"></i> </li>
+    <li>link istagram  <i class="bi bi-instagram"></i> </li>
+    <li>link twitter  <i class="bi bi-twitter"></i> </li>
+  </ul>
+  </div>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
   
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog Aulab</title>
-  <link rel="stylesheet" href="./Blogselfwork3css_files/style.css">
-  
-  <!-- Google Fonts Montserrat -->
-  <link rel="preconnect" href="https://fonts.googleapis.com/">
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-  <link href="./Blogselfwork3css_files/css2" rel="stylesheet">
-<!-- Code injected by Five-server -->
-  <script async="" data-id="five-server" data-file="c:\Users\utente\Desktop\es index.html\style.css\es index.html\index.html" type="application/javascript" src="./Blogselfwork3css_files/fiveserver.js.download"></script>
-  <style>      
-      /* Injected by five-server */
-      /*[data-highlight="true"] {
-        border: 1px rgb(90,170,255) solid !important;
-        background-color: rgba(155,215,255,0.5);
-        animation: fadeOutHighlight 1s forwards 0.5s;
-      }
-      img[data-highlight="true"] {
-        filter: sepia(100%) hue-rotate(180deg) saturate(200%);
-        animation: fadeOutHighlightIMG 0.5s forwards 0.5s;
-      }*/
-      @keyframes fadeOutHighlight {
-        from {background-color: rgba(155,215,255,0.5);}
-        to {background-color: rgba(155,215,255,0);}
-      }      
-      @keyframes fadeOutHighlightIMG {
-        0% {filter: sepia(100%) hue-rotate(180deg) saturate(200%);}
-        33% {filter: sepia(66%) hue-rotate(180deg) saturate(100%);}
-        50% {filter: sepia(50%) hue-rotate(90deg) saturate(50%);}
-        66% {filter: sepia(33%) hue-rotate(0deg) saturate(100%);}
-        100% {filter: sepia(0%) hue-rotate(0deg) saturate(100%);}
-      }
-      @keyframes fiveserverInfoPopup {
-        0%   {top:-40px;}
-        15%  {top:4px;}
-        85%  {top:4px;}
-        100% {top:-40px;}
-      }
-      /*smaller*/
-      @media (max-width: 640px) {
-        #fiveserver-info-wrapper {
-          max-width: 98%;
-        }
-        #fiveserver-info {
-          border-radius: 0px;
-        }      
-      }
 
-      </style></head>
-<body>
-  <nav id="navbar">
-    <img src="./Blogselfwork3css_files/logo aulab.jpg" alt="Logo Aulab" class="logo">
-    <ul class="listlink">
-      <li><a href="http://127.0.0.1:5500/#blog" class="link">blog</a></li>
-      <li><a href="http://127.0.0.1:5500/#guide" class="link">guide</a></li>
-      <li><a href="http://127.0.0.1:5500/#corsi" class="link">corsi</a></li>
-      <li><a href="http://127.0.0.1:5500/#chi-siamo" class="link">chi siamo</a></li>
-    </ul>
-  </nav>
+<!-- Modal -->
+<!-- Button trigger modal --> 
+ <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
 
-  <header>
-    <h1>blog</h1>
-    <a href="http://127.0.0.1:5500/#home" class="linkhome">home &gt;&gt;</a>
-  </header>
-
-  <main>
-    <section class="containerarticle">
-      <h2>articoli in evidenza</h2>
-      
-      <!-- Articolo 1 -->
-      <article>
-        <img src="./Blogselfwork3css_files/imm1.jpg" alt="Come diventare Data Analyst">
-        <p>31 agosto 2022</p>
-        <h4>Come diventare Data Analyst: la roadmap da seguire</h4>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-        <button class="btnarticle">leggi tutto &gt;&gt;</button>
-      </article>
-
-      <!-- Articolo 2 -->
-      <article>
-        <img src="./Blogselfwork3css_files/immag2.jpg" alt="Come diventare Web Developer">
-        <p>15 settembre 2022</p>
-        <h4>Come diventare Web Developer: la guida completa</h4>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-        <button class="btnarticle">leggi tutto &gt;&gt;</button>
-      </article>
-
-      <!-- Articolo 3 -->
-      <article>
-        <img src="./Blogselfwork3css_files/immagine3.jpg" alt="Come diventare Graphic Designer">
-        <p>20 ottobre 2022</p>
-        <h4>Come diventare Graphic Designer: i passi da seguire</h4>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-        <button class="btnarticle">leggi tutto &gt;&gt;</button>
-      </article>
-    </section>
-
-    <!-- Aside -->
-    <aside>
-      <h3>Lorem ipsum dolor sit amet.</h3>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-    </aside>
-  </main>
-
-  <footer>
-    <ul>
-      <li>link social</li>
-      <li>link social</li>
-      <li>link social</li>
-    </ul>
-    <p>lorem ipsum dolor sit amet consectetur adipiscing elit, eligendi, similique?</p>
-    <a href="http://127.0.0.1:5500/#navbar">
-      <img src="./Blogselfwork3css_files/immicon.png" alt="Torna su" class="immicon">
-    </a>
-  </footer>
+<!--modal-->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">grazie per averci contattato</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta, odio.
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-light" data-bs-dismiss="modal">chiudi</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 
-</body></html>
+
+
+
+
+
+
+
+
+
+    <!-- JS Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
